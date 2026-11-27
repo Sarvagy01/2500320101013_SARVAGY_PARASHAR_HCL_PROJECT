@@ -1,0 +1,7 @@
+rule_id,rule_description,rows_affected,action
+IMPUTE_01,Imputed missing passenger_count with default (1),16,IMPUTED
+CLEAN_01,Removed inverted timestamps or duration <= 0.5 min or > 24 hrs,19,REMOVED
+CLEAN_02,Removed zero or negative trip distance (<= 0.0 miles),100,REMOVED
+CLEAN_03,Removed negative or zero fare/total amounts (<= $0.00),50,REMOVED
+CLEAN_04,Removed fare outliers (< $2.50 or > $350.00),27,REMOVED
+CLEAN_05,Removed impossible speed records (> 100 mph),12,REMOVED

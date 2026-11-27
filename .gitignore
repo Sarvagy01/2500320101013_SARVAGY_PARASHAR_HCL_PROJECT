@@ -1,0 +1,12 @@
+# Python virtual environment & cache
+.venv/
+.uv_python/
+.uv_cache/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Data generated large files (raw / processed) can be tracked or excluded as needed
+# Here we keep processed datasets and sample raw data for instant execution
+# *.zip

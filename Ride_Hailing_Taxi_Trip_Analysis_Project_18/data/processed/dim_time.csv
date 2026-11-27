@@ -1,0 +1,1441 @@
+TimeKey,Hour,Minute,TimeString,TimeOfDayBucket,IsRushHour
+0,0,0,00:00,Late Night / Early Morning (00:00-06:00),0
+1,0,1,00:01,Late Night / Early Morning (00:00-06:00),0
+2,0,2,00:02,Late Night / Early Morning (00:00-06:00),0
+3,0,3,00:03,Late Night / Early Morning (00:00-06:00),0
+4,0,4,00:04,Late Night / Early Morning (00:00-06:00),0
+5,0,5,00:05,Late Night / Early Morning (00:00-06:00),0
+6,0,6,00:06,Late Night / Early Morning (00:00-06:00),0
+7,0,7,00:07,Late Night / Early Morning (00:00-06:00),0
+8,0,8,00:08,Late Night / Early Morning (00:00-06:00),0
+9,0,9,00:09,Late Night / Early Morning (00:00-06:00),0
+10,0,10,00:10,Late Night / Early Morning (00:00-06:00),0
+11,0,11,00:11,Late Night / Early Morning (00:00-06:00),0
+12,0,12,00:12,Late Night / Early Morning (00:00-06:00),0
+13,0,13,00:13,Late Night / Early Morning (00:00-06:00),0
+14,0,14,00:14,Late Night / Early Morning (00:00-06:00),0
+15,0,15,00:15,Late Night / Early Morning (00:00-06:00),0
+16,0,16,00:16,Late Night / Early Morning (00:00-06:00),0
+17,0,17,00:17,Late Night / Early Morning (00:00-06:00),0
+18,0,18,00:18,Late Night / Early Morning (00:00-06:00),0
+19,0,19,00:19,Late Night / Early Morning (00:00-06:00),0
+20,0,20,00:20,Late Night / Early Morning (00:00-06:00),0
+21,0,21,00:21,Late Night / Early Morning (00:00-06:00),0
+22,0,22,00:22,Late Night / Early Morning (00:00-06:00),0
+23,0,23,00:23,Late Night / Early Morning (00:00-06:00),0
+24,0,24,00:24,Late Night / Early Morning (00:00-06:00),0
+25,0,25,00:25,Late Night / Early Morning (00:00-06:00),0
+26,0,26,00:26,Late Night / Early Morning (00:00-06:00),0
+27,0,27,00:27,Late Night / Early Morning (00:00-06:00),0
+28,0,28,00:28,Late Night / Early Morning (00:00-06:00),0
+29,0,29,00:29,Late Night / Early Morning (00:00-06:00),0
+30,0,30,00:30,Late Night / Early Morning (00:00-06:00),0
+31,0,31,00:31,Late Night / Early Morning (00:00-06:00),0
+32,0,32,00:32,Late Night / Early Morning (00:00-06:00),0
+33,0,33,00:33,Late Night / Early Morning (00:00-06:00),0
+34,0,34,00:34,Late Night / Early Morning (00:00-06:00),0
+35,0,35,00:35,Late Night / Early Morning (00:00-06:00),0
+36,0,36,00:36,Late Night / Early Morning (00:00-06:00),0
+37,0,37,00:37,Late Night / Early Morning (00:00-06:00),0
+38,0,38,00:38,Late Night / Early Morning (00:00-06:00),0
+39,0,39,00:39,Late Night / Early Morning (00:00-06:00),0
+40,0,40,00:40,Late Night / Early Morning (00:00-06:00),0
+41,0,41,00:41,Late Night / Early Morning (00:00-06:00),0
+42,0,42,00:42,Late Night / Early Morning (00:00-06:00),0
+43,0,43,00:43,Late Night / Early Morning (00:00-06:00),0
+44,0,44,00:44,Late Night / Early Morning (00:00-06:00),0
+45,0,45,00:45,Late Night / Early Morning (00:00-06:00),0
+46,0,46,00:46,Late Night / Early Morning (00:00-06:00),0
+47,0,47,00:47,Late Night / Early Morning (00:00-06:00),0
+48,0,48,00:48,Late Night / Early Morning (00:00-06:00),0
+49,0,49,00:49,Late Night / Early Morning (00:00-06:00),0
+50,0,50,00:50,Late Night / Early Morning (00:00-06:00),0
+51,0,51,00:51,Late Night / Early Morning (00:00-06:00),0
+52,0,52,00:52,Late Night / Early Morning (00:00-06:00),0
+53,0,53,00:53,Late Night / Early Morning (00:00-06:00),0
+54,0,54,00:54,Late Night / Early Morning (00:00-06:00),0
+55,0,55,00:55,Late Night / Early Morning (00:00-06:00),0
+56,0,56,00:56,Late Night / Early Morning (00:00-06:00),0
+57,0,57,00:57,Late Night / Early Morning (00:00-06:00),0
+58,0,58,00:58,Late Night / Early Morning (00:00-06:00),0
+59,0,59,00:59,Late Night / Early Morning (00:00-06:00),0
+100,1,0,01:00,Late Night / Early Morning (00:00-06:00),0
+101,1,1,01:01,Late Night / Early Morning (00:00-06:00),0
+102,1,2,01:02,Late Night / Early Morning (00:00-06:00),0
+103,1,3,01:03,Late Night / Early Morning (00:00-06:00),0
+104,1,4,01:04,Late Night / Early Morning (00:00-06:00),0
+105,1,5,01:05,Late Night / Early Morning (00:00-06:00),0
+106,1,6,01:06,Late Night / Early Morning (00:00-06:00),0
+107,1,7,01:07,Late Night / Early Morning (00:00-06:00),0
+108,1,8,01:08,Late Night / Early Morning (00:00-06:00),0
+109,1,9,01:09,Late Night / Early Morning (00:00-06:00),0
+110,1,10,01:10,Late Night / Early Morning (00:00-06:00),0
+111,1,11,01:11,Late Night / Early Morning (00:00-06:00),0
+112,1,12,01:12,Late Night / Early Morning (00:00-06:00),0
+113,1,13,01:13,Late Night / Early Morning (00:00-06:00),0
+114,1,14,01:14,Late Night / Early Morning (00:00-06:00),0
+115,1,15,01:15,Late Night / Early Morning (00:00-06:00),0
+116,1,16,01:16,Late Night / Early Morning (00:00-06:00),0
+117,1,17,01:17,Late Night / Early Morning (00:00-06:00),0
+118,1,18,01:18,Late Night / Early Morning (00:00-06:00),0
+119,1,19,01:19,Late Night / Early Morning (00:00-06:00),0
+120,1,20,01:20,Late Night / Early Morning (00:00-06:00),0
+121,1,21,01:21,Late Night / Early Morning (00:00-06:00),0
+122,1,22,01:22,Late Night / Early Morning (00:00-06:00),0
+123,1,23,01:23,Late Night / Early Morning (00:00-06:00),0
+124,1,24,01:24,Late Night / Early Morning (00:00-06:00),0
+125,1,25,01:25,Late Night / Early Morning (00:00-06:00),0
+126,1,26,01:26,Late Night / Early Morning (00:00-06:00),0
+127,1,27,01:27,Late Night / Early Morning (00:00-06:00),0
+128,1,28,01:28,Late Night / Early Morning (00:00-06:00),0
+129,1,29,01:29,Late Night / Early Morning (00:00-06:00),0
+130,1,30,01:30,Late Night / Early Morning (00:00-06:00),0
+131,1,31,01:31,Late Night / Early Morning (00:00-06:00),0
+132,1,32,01:32,Late Night / Early Morning (00:00-06:00),0
+133,1,33,01:33,Late Night / Early Morning (00:00-06:00),0
+134,1,34,01:34,Late Night / Early Morning (00:00-06:00),0
+135,1,35,01:35,Late Night / Early Morning (00:00-06:00),0
+136,1,36,01:36,Late Night / Early Morning (00:00-06:00),0
+137,1,37,01:37,Late Night / Early Morning (00:00-06:00),0
+138,1,38,01:38,Late Night / Early Morning (00:00-06:00),0
+139,1,39,01:39,Late Night / Early Morning (00:00-06:00),0
+140,1,40,01:40,Late Night / Early Morning (00:00-06:00),0
+141,1,41,01:41,Late Night / Early Morning (00:00-06:00),0
+142,1,42,01:42,Late Night / Early Morning (00:00-06:00),0
+143,1,43,01:43,Late Night / Early Morning (00:00-06:00),0
+144,1,44,01:44,Late Night / Early Morning (00:00-06:00),0
+145,1,45,01:45,Late Night / Early Morning (00:00-06:00),0
+146,1,46,01:46,Late Night / Early Morning (00:00-06:00),0
+147,1,47,01:47,Late Night / Early Morning (00:00-06:00),0
+148,1,48,01:48,Late Night / Early Morning (00:00-06:00),0
+149,1,49,01:49,Late Night / Early Morning (00:00-06:00),0
+150,1,50,01:50,Late Night / Early Morning (00:00-06:00),0
+151,1,51,01:51,Late Night / Early Morning (00:00-06:00),0
+152,1,52,01:52,Late Night / Early Morning (00:00-06:00),0
+153,1,53,01:53,Late Night / Early Morning (00:00-06:00),0
+154,1,54,01:54,Late Night / Early Morning (00:00-06:00),0
+155,1,55,01:55,Late Night / Early Morning (00:00-06:00),0
+156,1,56,01:56,Late Night / Early Morning (00:00-06:00),0
+157,1,57,01:57,Late Night / Early Morning (00:00-06:00),0
+158,1,58,01:58,Late Night / Early Morning (00:00-06:00),0
+159,1,59,01:59,Late Night / Early Morning (00:00-06:00),0
+200,2,0,02:00,Late Night / Early Morning (00:00-06:00),0
+201,2,1,02:01,Late Night / Early Morning (00:00-06:00),0
+202,2,2,02:02,Late Night / Early Morning (00:00-06:00),0
+203,2,3,02:03,Late Night / Early Morning (00:00-06:00),0
+204,2,4,02:04,Late Night / Early Morning (00:00-06:00),0
+205,2,5,02:05,Late Night / Early Morning (00:00-06:00),0
+206,2,6,02:06,Late Night / Early Morning (00:00-06:00),0
+207,2,7,02:07,Late Night / Early Morning (00:00-06:00),0
+208,2,8,02:08,Late Night / Early Morning (00:00-06:00),0
+209,2,9,02:09,Late Night / Early Morning (00:00-06:00),0
+210,2,10,02:10,Late Night / Early Morning (00:00-06:00),0
+211,2,11,02:11,Late Night / Early Morning (00:00-06:00),0
+212,2,12,02:12,Late Night / Early Morning (00:00-06:00),0
+213,2,13,02:13,Late Night / Early Morning (00:00-06:00),0
+214,2,14,02:14,Late Night / Early Morning (00:00-06:00),0
+215,2,15,02:15,Late Night / Early Morning (00:00-06:00),0
+216,2,16,02:16,Late Night / Early Morning (00:00-06:00),0
+217,2,17,02:17,Late Night / Early Morning (00:00-06:00),0
+218,2,18,02:18,Late Night / Early Morning (00:00-06:00),0
+219,2,19,02:19,Late Night / Early Morning (00:00-06:00),0
+220,2,20,02:20,Late Night / Early Morning (00:00-06:00),0
+221,2,21,02:21,Late Night / Early Morning (00:00-06:00),0
+222,2,22,02:22,Late Night / Early Morning (00:00-06:00),0
+223,2,23,02:23,Late Night / Early Morning (00:00-06:00),0
+224,2,24,02:24,Late Night / Early Morning (00:00-06:00),0
+225,2,25,02:25,Late Night / Early Morning (00:00-06:00),0
+226,2,26,02:26,Late Night / Early Morning (00:00-06:00),0
+227,2,27,02:27,Late Night / Early Morning (00:00-06:00),0
+228,2,28,02:28,Late Night / Early Morning (00:00-06:00),0
+229,2,29,02:29,Late Night / Early Morning (00:00-06:00),0
+230,2,30,02:30,Late Night / Early Morning (00:00-06:00),0
+231,2,31,02:31,Late Night / Early Morning (00:00-06:00),0
+232,2,32,02:32,Late Night / Early Morning (00:00-06:00),0
+233,2,33,02:33,Late Night / Early Morning (00:00-06:00),0
+234,2,34,02:34,Late Night / Early Morning (00:00-06:00),0
+235,2,35,02:35,Late Night / Early Morning (00:00-06:00),0
+236,2,36,02:36,Late Night / Early Morning (00:00-06:00),0
+237,2,37,02:37,Late Night / Early Morning (00:00-06:00),0
+238,2,38,02:38,Late Night / Early Morning (00:00-06:00),0
+239,2,39,02:39,Late Night / Early Morning (00:00-06:00),0
+240,2,40,02:40,Late Night / Early Morning (00:00-06:00),0
+241,2,41,02:41,Late Night / Early Morning (00:00-06:00),0
+242,2,42,02:42,Late Night / Early Morning (00:00-06:00),0
+243,2,43,02:43,Late Night / Early Morning (00:00-06:00),0
+244,2,44,02:44,Late Night / Early Morning (00:00-06:00),0
+245,2,45,02:45,Late Night / Early Morning (00:00-06:00),0
+246,2,46,02:46,Late Night / Early Morning (00:00-06:00),0
+247,2,47,02:47,Late Night / Early Morning (00:00-06:00),0
+248,2,48,02:48,Late Night / Early Morning (00:00-06:00),0
+249,2,49,02:49,Late Night / Early Morning (00:00-06:00),0
+250,2,50,02:50,Late Night / Early Morning (00:00-06:00),0
+251,2,51,02:51,Late Night / Early Morning (00:00-06:00),0
+252,2,52,02:52,Late Night / Early Morning (00:00-06:00),0
+253,2,53,02:53,Late Night / Early Morning (00:00-06:00),0
+254,2,54,02:54,Late Night / Early Morning (00:00-06:00),0
+255,2,55,02:55,Late Night / Early Morning (00:00-06:00),0
+256,2,56,02:56,Late Night / Early Morning (00:00-06:00),0
+257,2,57,02:57,Late Night / Early Morning (00:00-06:00),0
+258,2,58,02:58,Late Night / Early Morning (00:00-06:00),0
+259,2,59,02:59,Late Night / Early Morning (00:00-06:00),0
+300,3,0,03:00,Late Night / Early Morning (00:00-06:00),0
+301,3,1,03:01,Late Night / Early Morning (00:00-06:00),0
+302,3,2,03:02,Late Night / Early Morning (00:00-06:00),0
+303,3,3,03:03,Late Night / Early Morning (00:00-06:00),0
+304,3,4,03:04,Late Night / Early Morning (00:00-06:00),0
+305,3,5,03:05,Late Night / Early Morning (00:00-06:00),0
+306,3,6,03:06,Late Night / Early Morning (00:00-06:00),0
+307,3,7,03:07,Late Night / Early Morning (00:00-06:00),0
+308,3,8,03:08,Late Night / Early Morning (00:00-06:00),0
+309,3,9,03:09,Late Night / Early Morning (00:00-06:00),0
+310,3,10,03:10,Late Night / Early Morning (00:00-06:00),0
+311,3,11,03:11,Late Night / Early Morning (00:00-06:00),0
+312,3,12,03:12,Late Night / Early Morning (00:00-06:00),0
+313,3,13,03:13,Late Night / Early Morning (00:00-06:00),0
+314,3,14,03:14,Late Night / Early Morning (00:00-06:00),0
+315,3,15,03:15,Late Night / Early Morning (00:00-06:00),0
+316,3,16,03:16,Late Night / Early Morning (00:00-06:00),0
+317,3,17,03:17,Late Night / Early Morning (00:00-06:00),0
+318,3,18,03:18,Late Night / Early Morning (00:00-06:00),0
+319,3,19,03:19,Late Night / Early Morning (00:00-06:00),0
+320,3,20,03:20,Late Night / Early Morning (00:00-06:00),0
+321,3,21,03:21,Late Night / Early Morning (00:00-06:00),0
+322,3,22,03:22,Late Night / Early Morning (00:00-06:00),0
+323,3,23,03:23,Late Night / Early Morning (00:00-06:00),0
+324,3,24,03:24,Late Night / Early Morning (00:00-06:00),0
+325,3,25,03:25,Late Night / Early Morning (00:00-06:00),0
+326,3,26,03:26,Late Night / Early Morning (00:00-06:00),0
+327,3,27,03:27,Late Night / Early Morning (00:00-06:00),0
+328,3,28,03:28,Late Night / Early Morning (00:00-06:00),0
+329,3,29,03:29,Late Night / Early Morning (00:00-06:00),0
+330,3,30,03:30,Late Night / Early Morning (00:00-06:00),0
+331,3,31,03:31,Late Night / Early Morning (00:00-06:00),0
+332,3,32,03:32,Late Night / Early Morning (00:00-06:00),0
+333,3,33,03:33,Late Night / Early Morning (00:00-06:00),0
+334,3,34,03:34,Late Night / Early Morning (00:00-06:00),0
+335,3,35,03:35,Late Night / Early Morning (00:00-06:00),0
+336,3,36,03:36,Late Night / Early Morning (00:00-06:00),0
+337,3,37,03:37,Late Night / Early Morning (00:00-06:00),0
+338,3,38,03:38,Late Night / Early Morning (00:00-06:00),0
+339,3,39,03:39,Late Night / Early Morning (00:00-06:00),0
+340,3,40,03:40,Late Night / Early Morning (00:00-06:00),0
+341,3,41,03:41,Late Night / Early Morning (00:00-06:00),0
+342,3,42,03:42,Late Night / Early Morning (00:00-06:00),0
+343,3,43,03:43,Late Night / Early Morning (00:00-06:00),0
+344,3,44,03:44,Late Night / Early Morning (00:00-06:00),0
+345,3,45,03:45,Late Night / Early Morning (00:00-06:00),0
+346,3,46,03:46,Late Night / Early Morning (00:00-06:00),0
+347,3,47,03:47,Late Night / Early Morning (00:00-06:00),0
+348,3,48,03:48,Late Night / Early Morning (00:00-06:00),0
+349,3,49,03:49,Late Night / Early Morning (00:00-06:00),0
+350,3,50,03:50,Late Night / Early Morning (00:00-06:00),0
+351,3,51,03:51,Late Night / Early Morning (00:00-06:00),0
+352,3,52,03:52,Late Night / Early Morning (00:00-06:00),0
+353,3,53,03:53,Late Night / Early Morning (00:00-06:00),0
+354,3,54,03:54,Late Night / Early Morning (00:00-06:00),0
+355,3,55,03:55,Late Night / Early Morning (00:00-06:00),0
+356,3,56,03:56,Late Night / Early Morning (00:00-06:00),0
+357,3,57,03:57,Late Night / Early Morning (00:00-06:00),0
+358,3,58,03:58,Late Night / Early Morning (00:00-06:00),0
+359,3,59,03:59,Late Night / Early Morning (00:00-06:00),0
+400,4,0,04:00,Late Night / Early Morning (00:00-06:00),0
+401,4,1,04:01,Late Night / Early Morning (00:00-06:00),0
+402,4,2,04:02,Late Night / Early Morning (00:00-06:00),0
+403,4,3,04:03,Late Night / Early Morning (00:00-06:00),0
+404,4,4,04:04,Late Night / Early Morning (00:00-06:00),0
+405,4,5,04:05,Late Night / Early Morning (00:00-06:00),0
+406,4,6,04:06,Late Night / Early Morning (00:00-06:00),0
+407,4,7,04:07,Late Night / Early Morning (00:00-06:00),0
+408,4,8,04:08,Late Night / Early Morning (00:00-06:00),0
+409,4,9,04:09,Late Night / Early Morning (00:00-06:00),0
+410,4,10,04:10,Late Night / Early Morning (00:00-06:00),0
+411,4,11,04:11,Late Night / Early Morning (00:00-06:00),0
+412,4,12,04:12,Late Night / Early Morning (00:00-06:00),0
+413,4,13,04:13,Late Night / Early Morning (00:00-06:00),0
+414,4,14,04:14,Late Night / Early Morning (00:00-06:00),0
+415,4,15,04:15,Late Night / Early Morning (00:00-06:00),0
+416,4,16,04:16,Late Night / Early Morning (00:00-06:00),0
+417,4,17,04:17,Late Night / Early Morning (00:00-06:00),0
+418,4,18,04:18,Late Night / Early Morning (00:00-06:00),0
+419,4,19,04:19,Late Night / Early Morning (00:00-06:00),0
+420,4,20,04:20,Late Night / Early Morning (00:00-06:00),0
+421,4,21,04:21,Late Night / Early Morning (00:00-06:00),0
+422,4,22,04:22,Late Night / Early Morning (00:00-06:00),0
+423,4,23,04:23,Late Night / Early Morning (00:00-06:00),0
+424,4,24,04:24,Late Night / Early Morning (00:00-06:00),0
+425,4,25,04:25,Late Night / Early Morning (00:00-06:00),0
+426,4,26,04:26,Late Night / Early Morning (00:00-06:00),0
+427,4,27,04:27,Late Night / Early Morning (00:00-06:00),0
+428,4,28,04:28,Late Night / Early Morning (00:00-06:00),0
+429,4,29,04:29,Late Night / Early Morning (00:00-06:00),0
+430,4,30,04:30,Late Night / Early Morning (00:00-06:00),0
+431,4,31,04:31,Late Night / Early Morning (00:00-06:00),0
+432,4,32,04:32,Late Night / Early Morning (00:00-06:00),0
+433,4,33,04:33,Late Night / Early Morning (00:00-06:00),0
+434,4,34,04:34,Late Night / Early Morning (00:00-06:00),0
+435,4,35,04:35,Late Night / Early Morning (00:00-06:00),0
+436,4,36,04:36,Late Night / Early Morning (00:00-06:00),0
+437,4,37,04:37,Late Night / Early Morning (00:00-06:00),0
+438,4,38,04:38,Late Night / Early Morning (00:00-06:00),0
+439,4,39,04:39,Late Night / Early Morning (00:00-06:00),0
+440,4,40,04:40,Late Night / Early Morning (00:00-06:00),0
+441,4,41,04:41,Late Night / Early Morning (00:00-06:00),0
+442,4,42,04:42,Late Night / Early Morning (00:00-06:00),0
+443,4,43,04:43,Late Night / Early Morning (00:00-06:00),0
+444,4,44,04:44,Late Night / Early Morning (00:00-06:00),0
+445,4,45,04:45,Late Night / Early Morning (00:00-06:00),0
+446,4,46,04:46,Late Night / Early Morning (00:00-06:00),0
+447,4,47,04:47,Late Night / Early Morning (00:00-06:00),0
+448,4,48,04:48,Late Night / Early Morning (00:00-06:00),0
+449,4,49,04:49,Late Night / Early Morning (00:00-06:00),0
+450,4,50,04:50,Late Night / Early Morning (00:00-06:00),0
+451,4,51,04:51,Late Night / Early Morning (00:00-06:00),0
+452,4,52,04:52,Late Night / Early Morning (00:00-06:00),0
+453,4,53,04:53,Late Night / Early Morning (00:00-06:00),0
+454,4,54,04:54,Late Night / Early Morning (00:00-06:00),0
+455,4,55,04:55,Late Night / Early Morning (00:00-06:00),0
+456,4,56,04:56,Late Night / Early Morning (00:00-06:00),0
+457,4,57,04:57,Late Night / Early Morning (00:00-06:00),0
+458,4,58,04:58,Late Night / Early Morning (00:00-06:00),0
+459,4,59,04:59,Late Night / Early Morning (00:00-06:00),0
+500,5,0,05:00,Late Night / Early Morning (00:00-06:00),0
+501,5,1,05:01,Late Night / Early Morning (00:00-06:00),0
+502,5,2,05:02,Late Night / Early Morning (00:00-06:00),0
+503,5,3,05:03,Late Night / Early Morning (00:00-06:00),0
+504,5,4,05:04,Late Night / Early Morning (00:00-06:00),0
+505,5,5,05:05,Late Night / Early Morning (00:00-06:00),0
+506,5,6,05:06,Late Night / Early Morning (00:00-06:00),0
+507,5,7,05:07,Late Night / Early Morning (00:00-06:00),0
+508,5,8,05:08,Late Night / Early Morning (00:00-06:00),0
+509,5,9,05:09,Late Night / Early Morning (00:00-06:00),0
+510,5,10,05:10,Late Night / Early Morning (00:00-06:00),0
+511,5,11,05:11,Late Night / Early Morning (00:00-06:00),0
+512,5,12,05:12,Late Night / Early Morning (00:00-06:00),0
+513,5,13,05:13,Late Night / Early Morning (00:00-06:00),0
+514,5,14,05:14,Late Night / Early Morning (00:00-06:00),0
+515,5,15,05:15,Late Night / Early Morning (00:00-06:00),0
+516,5,16,05:16,Late Night / Early Morning (00:00-06:00),0
+517,5,17,05:17,Late Night / Early Morning (00:00-06:00),0
+518,5,18,05:18,Late Night / Early Morning (00:00-06:00),0
+519,5,19,05:19,Late Night / Early Morning (00:00-06:00),0
+520,5,20,05:20,Late Night / Early Morning (00:00-06:00),0
+521,5,21,05:21,Late Night / Early Morning (00:00-06:00),0
+522,5,22,05:22,Late Night / Early Morning (00:00-06:00),0
+523,5,23,05:23,Late Night / Early Morning (00:00-06:00),0
+524,5,24,05:24,Late Night / Early Morning (00:00-06:00),0
+525,5,25,05:25,Late Night / Early Morning (00:00-06:00),0
+526,5,26,05:26,Late Night / Early Morning (00:00-06:00),0
+527,5,27,05:27,Late Night / Early Morning (00:00-06:00),0
+528,5,28,05:28,Late Night / Early Morning (00:00-06:00),0
+529,5,29,05:29,Late Night / Early Morning (00:00-06:00),0
+530,5,30,05:30,Late Night / Early Morning (00:00-06:00),0
+531,5,31,05:31,Late Night / Early Morning (00:00-06:00),0
+532,5,32,05:32,Late Night / Early Morning (00:00-06:00),0
+533,5,33,05:33,Late Night / Early Morning (00:00-06:00),0
+534,5,34,05:34,Late Night / Early Morning (00:00-06:00),0
+535,5,35,05:35,Late Night / Early Morning (00:00-06:00),0
+536,5,36,05:36,Late Night / Early Morning (00:00-06:00),0
+537,5,37,05:37,Late Night / Early Morning (00:00-06:00),0
+538,5,38,05:38,Late Night / Early Morning (00:00-06:00),0
+539,5,39,05:39,Late Night / Early Morning (00:00-06:00),0
+540,5,40,05:40,Late Night / Early Morning (00:00-06:00),0
+541,5,41,05:41,Late Night / Early Morning (00:00-06:00),0
+542,5,42,05:42,Late Night / Early Morning (00:00-06:00),0
+543,5,43,05:43,Late Night / Early Morning (00:00-06:00),0
+544,5,44,05:44,Late Night / Early Morning (00:00-06:00),0
+545,5,45,05:45,Late Night / Early Morning (00:00-06:00),0
+546,5,46,05:46,Late Night / Early Morning (00:00-06:00),0
+547,5,47,05:47,Late Night / Early Morning (00:00-06:00),0
+548,5,48,05:48,Late Night / Early Morning (00:00-06:00),0
+549,5,49,05:49,Late Night / Early Morning (00:00-06:00),0
+550,5,50,05:50,Late Night / Early Morning (00:00-06:00),0
+551,5,51,05:51,Late Night / Early Morning (00:00-06:00),0
+552,5,52,05:52,Late Night / Early Morning (00:00-06:00),0
+553,5,53,05:53,Late Night / Early Morning (00:00-06:00),0
+554,5,54,05:54,Late Night / Early Morning (00:00-06:00),0
+555,5,55,05:55,Late Night / Early Morning (00:00-06:00),0
+556,5,56,05:56,Late Night / Early Morning (00:00-06:00),0
+557,5,57,05:57,Late Night / Early Morning (00:00-06:00),0
+558,5,58,05:58,Late Night / Early Morning (00:00-06:00),0
+559,5,59,05:59,Late Night / Early Morning (00:00-06:00),0
+600,6,0,06:00,Morning Rush (06:00-10:00),0
+601,6,1,06:01,Morning Rush (06:00-10:00),0
+602,6,2,06:02,Morning Rush (06:00-10:00),0
+603,6,3,06:03,Morning Rush (06:00-10:00),0
+604,6,4,06:04,Morning Rush (06:00-10:00),0
+605,6,5,06:05,Morning Rush (06:00-10:00),0
+606,6,6,06:06,Morning Rush (06:00-10:00),0
+607,6,7,06:07,Morning Rush (06:00-10:00),0
+608,6,8,06:08,Morning Rush (06:00-10:00),0
+609,6,9,06:09,Morning Rush (06:00-10:00),0
+610,6,10,06:10,Morning Rush (06:00-10:00),0
+611,6,11,06:11,Morning Rush (06:00-10:00),0
+612,6,12,06:12,Morning Rush (06:00-10:00),0
+613,6,13,06:13,Morning Rush (06:00-10:00),0
+614,6,14,06:14,Morning Rush (06:00-10:00),0
+615,6,15,06:15,Morning Rush (06:00-10:00),0
+616,6,16,06:16,Morning Rush (06:00-10:00),0
+617,6,17,06:17,Morning Rush (06:00-10:00),0
+618,6,18,06:18,Morning Rush (06:00-10:00),0
+619,6,19,06:19,Morning Rush (06:00-10:00),0
+620,6,20,06:20,Morning Rush (06:00-10:00),0
+621,6,21,06:21,Morning Rush (06:00-10:00),0
+622,6,22,06:22,Morning Rush (06:00-10:00),0
+623,6,23,06:23,Morning Rush (06:00-10:00),0
+624,6,24,06:24,Morning Rush (06:00-10:00),0
+625,6,25,06:25,Morning Rush (06:00-10:00),0
+626,6,26,06:26,Morning Rush (06:00-10:00),0
+627,6,27,06:27,Morning Rush (06:00-10:00),0
+628,6,28,06:28,Morning Rush (06:00-10:00),0
+629,6,29,06:29,Morning Rush (06:00-10:00),0
+630,6,30,06:30,Morning Rush (06:00-10:00),0
+631,6,31,06:31,Morning Rush (06:00-10:00),0
+632,6,32,06:32,Morning Rush (06:00-10:00),0
+633,6,33,06:33,Morning Rush (06:00-10:00),0
+634,6,34,06:34,Morning Rush (06:00-10:00),0
+635,6,35,06:35,Morning Rush (06:00-10:00),0
+636,6,36,06:36,Morning Rush (06:00-10:00),0
+637,6,37,06:37,Morning Rush (06:00-10:00),0
+638,6,38,06:38,Morning Rush (06:00-10:00),0
+639,6,39,06:39,Morning Rush (06:00-10:00),0
+640,6,40,06:40,Morning Rush (06:00-10:00),0
+641,6,41,06:41,Morning Rush (06:00-10:00),0
+642,6,42,06:42,Morning Rush (06:00-10:00),0
+643,6,43,06:43,Morning Rush (06:00-10:00),0
+644,6,44,06:44,Morning Rush (06:00-10:00),0
+645,6,45,06:45,Morning Rush (06:00-10:00),0
+646,6,46,06:46,Morning Rush (06:00-10:00),0
+647,6,47,06:47,Morning Rush (06:00-10:00),0
+648,6,48,06:48,Morning Rush (06:00-10:00),0
+649,6,49,06:49,Morning Rush (06:00-10:00),0
+650,6,50,06:50,Morning Rush (06:00-10:00),0
+651,6,51,06:51,Morning Rush (06:00-10:00),0
+652,6,52,06:52,Morning Rush (06:00-10:00),0
+653,6,53,06:53,Morning Rush (06:00-10:00),0
+654,6,54,06:54,Morning Rush (06:00-10:00),0
+655,6,55,06:55,Morning Rush (06:00-10:00),0
+656,6,56,06:56,Morning Rush (06:00-10:00),0
+657,6,57,06:57,Morning Rush (06:00-10:00),0
+658,6,58,06:58,Morning Rush (06:00-10:00),0
+659,6,59,06:59,Morning Rush (06:00-10:00),0
+700,7,0,07:00,Morning Rush (06:00-10:00),1
+701,7,1,07:01,Morning Rush (06:00-10:00),1
+702,7,2,07:02,Morning Rush (06:00-10:00),1
+703,7,3,07:03,Morning Rush (06:00-10:00),1
+704,7,4,07:04,Morning Rush (06:00-10:00),1
+705,7,5,07:05,Morning Rush (06:00-10:00),1
+706,7,6,07:06,Morning Rush (06:00-10:00),1
+707,7,7,07:07,Morning Rush (06:00-10:00),1
+708,7,8,07:08,Morning Rush (06:00-10:00),1
+709,7,9,07:09,Morning Rush (06:00-10:00),1
+710,7,10,07:10,Morning Rush (06:00-10:00),1
+711,7,11,07:11,Morning Rush (06:00-10:00),1
+712,7,12,07:12,Morning Rush (06:00-10:00),1
+713,7,13,07:13,Morning Rush (06:00-10:00),1
+714,7,14,07:14,Morning Rush (06:00-10:00),1
+715,7,15,07:15,Morning Rush (06:00-10:00),1
+716,7,16,07:16,Morning Rush (06:00-10:00),1
+717,7,17,07:17,Morning Rush (06:00-10:00),1
+718,7,18,07:18,Morning Rush (06:00-10:00),1
+719,7,19,07:19,Morning Rush (06:00-10:00),1
+720,7,20,07:20,Morning Rush (06:00-10:00),1
+721,7,21,07:21,Morning Rush (06:00-10:00),1
+722,7,22,07:22,Morning Rush (06:00-10:00),1
+723,7,23,07:23,Morning Rush (06:00-10:00),1
+724,7,24,07:24,Morning Rush (06:00-10:00),1
+725,7,25,07:25,Morning Rush (06:00-10:00),1
+726,7,26,07:26,Morning Rush (06:00-10:00),1
+727,7,27,07:27,Morning Rush (06:00-10:00),1
+728,7,28,07:28,Morning Rush (06:00-10:00),1
+729,7,29,07:29,Morning Rush (06:00-10:00),1
+730,7,30,07:30,Morning Rush (06:00-10:00),1
+731,7,31,07:31,Morning Rush (06:00-10:00),1
+732,7,32,07:32,Morning Rush (06:00-10:00),1
+733,7,33,07:33,Morning Rush (06:00-10:00),1
+734,7,34,07:34,Morning Rush (06:00-10:00),1
+735,7,35,07:35,Morning Rush (06:00-10:00),1
+736,7,36,07:36,Morning Rush (06:00-10:00),1
+737,7,37,07:37,Morning Rush (06:00-10:00),1
+738,7,38,07:38,Morning Rush (06:00-10:00),1
+739,7,39,07:39,Morning Rush (06:00-10:00),1
+740,7,40,07:40,Morning Rush (06:00-10:00),1
+741,7,41,07:41,Morning Rush (06:00-10:00),1
+742,7,42,07:42,Morning Rush (06:00-10:00),1
+743,7,43,07:43,Morning Rush (06:00-10:00),1
+744,7,44,07:44,Morning Rush (06:00-10:00),1
+745,7,45,07:45,Morning Rush (06:00-10:00),1
+746,7,46,07:46,Morning Rush (06:00-10:00),1
+747,7,47,07:47,Morning Rush (06:00-10:00),1
+748,7,48,07:48,Morning Rush (06:00-10:00),1
+749,7,49,07:49,Morning Rush (06:00-10:00),1
+750,7,50,07:50,Morning Rush (06:00-10:00),1
+751,7,51,07:51,Morning Rush (06:00-10:00),1
+752,7,52,07:52,Morning Rush (06:00-10:00),1
+753,7,53,07:53,Morning Rush (06:00-10:00),1
+754,7,54,07:54,Morning Rush (06:00-10:00),1
+755,7,55,07:55,Morning Rush (06:00-10:00),1
+756,7,56,07:56,Morning Rush (06:00-10:00),1
+757,7,57,07:57,Morning Rush (06:00-10:00),1
+758,7,58,07:58,Morning Rush (06:00-10:00),1
+759,7,59,07:59,Morning Rush (06:00-10:00),1
+800,8,0,08:00,Morning Rush (06:00-10:00),1
+801,8,1,08:01,Morning Rush (06:00-10:00),1
+802,8,2,08:02,Morning Rush (06:00-10:00),1
+803,8,3,08:03,Morning Rush (06:00-10:00),1
+804,8,4,08:04,Morning Rush (06:00-10:00),1
+805,8,5,08:05,Morning Rush (06:00-10:00),1
+806,8,6,08:06,Morning Rush (06:00-10:00),1
+807,8,7,08:07,Morning Rush (06:00-10:00),1
+808,8,8,08:08,Morning Rush (06:00-10:00),1
+809,8,9,08:09,Morning Rush (06:00-10:00),1
+810,8,10,08:10,Morning Rush (06:00-10:00),1
+811,8,11,08:11,Morning Rush (06:00-10:00),1
+812,8,12,08:12,Morning Rush (06:00-10:00),1
+813,8,13,08:13,Morning Rush (06:00-10:00),1
+814,8,14,08:14,Morning Rush (06:00-10:00),1
+815,8,15,08:15,Morning Rush (06:00-10:00),1
+816,8,16,08:16,Morning Rush (06:00-10:00),1
+817,8,17,08:17,Morning Rush (06:00-10:00),1
+818,8,18,08:18,Morning Rush (06:00-10:00),1
+819,8,19,08:19,Morning Rush (06:00-10:00),1
+820,8,20,08:20,Morning Rush (06:00-10:00),1
+821,8,21,08:21,Morning Rush (06:00-10:00),1
+822,8,22,08:22,Morning Rush (06:00-10:00),1
+823,8,23,08:23,Morning Rush (06:00-10:00),1
+824,8,24,08:24,Morning Rush (06:00-10:00),1
+825,8,25,08:25,Morning Rush (06:00-10:00),1
+826,8,26,08:26,Morning Rush (06:00-10:00),1
+827,8,27,08:27,Morning Rush (06:00-10:00),1
+828,8,28,08:28,Morning Rush (06:00-10:00),1
+829,8,29,08:29,Morning Rush (06:00-10:00),1
+830,8,30,08:30,Morning Rush (06:00-10:00),1
+831,8,31,08:31,Morning Rush (06:00-10:00),1
+832,8,32,08:32,Morning Rush (06:00-10:00),1
+833,8,33,08:33,Morning Rush (06:00-10:00),1
+834,8,34,08:34,Morning Rush (06:00-10:00),1
+835,8,35,08:35,Morning Rush (06:00-10:00),1
+836,8,36,08:36,Morning Rush (06:00-10:00),1
+837,8,37,08:37,Morning Rush (06:00-10:00),1
+838,8,38,08:38,Morning Rush (06:00-10:00),1
+839,8,39,08:39,Morning Rush (06:00-10:00),1
+840,8,40,08:40,Morning Rush (06:00-10:00),1
+841,8,41,08:41,Morning Rush (06:00-10:00),1
+842,8,42,08:42,Morning Rush (06:00-10:00),1
+843,8,43,08:43,Morning Rush (06:00-10:00),1
+844,8,44,08:44,Morning Rush (06:00-10:00),1
+845,8,45,08:45,Morning Rush (06:00-10:00),1
+846,8,46,08:46,Morning Rush (06:00-10:00),1
+847,8,47,08:47,Morning Rush (06:00-10:00),1
+848,8,48,08:48,Morning Rush (06:00-10:00),1
+849,8,49,08:49,Morning Rush (06:00-10:00),1
+850,8,50,08:50,Morning Rush (06:00-10:00),1
+851,8,51,08:51,Morning Rush (06:00-10:00),1
+852,8,52,08:52,Morning Rush (06:00-10:00),1
+853,8,53,08:53,Morning Rush (06:00-10:00),1
+854,8,54,08:54,Morning Rush (06:00-10:00),1
+855,8,55,08:55,Morning Rush (06:00-10:00),1
+856,8,56,08:56,Morning Rush (06:00-10:00),1
+857,8,57,08:57,Morning Rush (06:00-10:00),1
+858,8,58,08:58,Morning Rush (06:00-10:00),1
+859,8,59,08:59,Morning Rush (06:00-10:00),1
+900,9,0,09:00,Morning Rush (06:00-10:00),1
+901,9,1,09:01,Morning Rush (06:00-10:00),1
+902,9,2,09:02,Morning Rush (06:00-10:00),1
+903,9,3,09:03,Morning Rush (06:00-10:00),1
+904,9,4,09:04,Morning Rush (06:00-10:00),1
+905,9,5,09:05,Morning Rush (06:00-10:00),1
+906,9,6,09:06,Morning Rush (06:00-10:00),1
+907,9,7,09:07,Morning Rush (06:00-10:00),1
+908,9,8,09:08,Morning Rush (06:00-10:00),1
+909,9,9,09:09,Morning Rush (06:00-10:00),1
+910,9,10,09:10,Morning Rush (06:00-10:00),1
+911,9,11,09:11,Morning Rush (06:00-10:00),1
+912,9,12,09:12,Morning Rush (06:00-10:00),1
+913,9,13,09:13,Morning Rush (06:00-10:00),1
+914,9,14,09:14,Morning Rush (06:00-10:00),1
+915,9,15,09:15,Morning Rush (06:00-10:00),1
+916,9,16,09:16,Morning Rush (06:00-10:00),1
+917,9,17,09:17,Morning Rush (06:00-10:00),1
+918,9,18,09:18,Morning Rush (06:00-10:00),1
+919,9,19,09:19,Morning Rush (06:00-10:00),1
+920,9,20,09:20,Morning Rush (06:00-10:00),1
+921,9,21,09:21,Morning Rush (06:00-10:00),1
+922,9,22,09:22,Morning Rush (06:00-10:00),1
+923,9,23,09:23,Morning Rush (06:00-10:00),1
+924,9,24,09:24,Morning Rush (06:00-10:00),1
+925,9,25,09:25,Morning Rush (06:00-10:00),1
+926,9,26,09:26,Morning Rush (06:00-10:00),1
+927,9,27,09:27,Morning Rush (06:00-10:00),1
+928,9,28,09:28,Morning Rush (06:00-10:00),1
+929,9,29,09:29,Morning Rush (06:00-10:00),1
+930,9,30,09:30,Morning Rush (06:00-10:00),1
+931,9,31,09:31,Morning Rush (06:00-10:00),1
+932,9,32,09:32,Morning Rush (06:00-10:00),1
+933,9,33,09:33,Morning Rush (06:00-10:00),1
+934,9,34,09:34,Morning Rush (06:00-10:00),1
+935,9,35,09:35,Morning Rush (06:00-10:00),1
+936,9,36,09:36,Morning Rush (06:00-10:00),1
+937,9,37,09:37,Morning Rush (06:00-10:00),1
+938,9,38,09:38,Morning Rush (06:00-10:00),1
+939,9,39,09:39,Morning Rush (06:00-10:00),1
+940,9,40,09:40,Morning Rush (06:00-10:00),1
+941,9,41,09:41,Morning Rush (06:00-10:00),1
+942,9,42,09:42,Morning Rush (06:00-10:00),1
+943,9,43,09:43,Morning Rush (06:00-10:00),1
+944,9,44,09:44,Morning Rush (06:00-10:00),1
+945,9,45,09:45,Morning Rush (06:00-10:00),1
+946,9,46,09:46,Morning Rush (06:00-10:00),1
+947,9,47,09:47,Morning Rush (06:00-10:00),1
+948,9,48,09:48,Morning Rush (06:00-10:00),1
+949,9,49,09:49,Morning Rush (06:00-10:00),1
+950,9,50,09:50,Morning Rush (06:00-10:00),1
+951,9,51,09:51,Morning Rush (06:00-10:00),1
+952,9,52,09:52,Morning Rush (06:00-10:00),1
+953,9,53,09:53,Morning Rush (06:00-10:00),1
+954,9,54,09:54,Morning Rush (06:00-10:00),1
+955,9,55,09:55,Morning Rush (06:00-10:00),1
+956,9,56,09:56,Morning Rush (06:00-10:00),1
+957,9,57,09:57,Morning Rush (06:00-10:00),1
+958,9,58,09:58,Morning Rush (06:00-10:00),1
+959,9,59,09:59,Morning Rush (06:00-10:00),1
+1000,10,0,10:00,Midday (10:00-16:00),0
+1001,10,1,10:01,Midday (10:00-16:00),0
+1002,10,2,10:02,Midday (10:00-16:00),0
+1003,10,3,10:03,Midday (10:00-16:00),0
+1004,10,4,10:04,Midday (10:00-16:00),0
+1005,10,5,10:05,Midday (10:00-16:00),0
+1006,10,6,10:06,Midday (10:00-16:00),0
+1007,10,7,10:07,Midday (10:00-16:00),0
+1008,10,8,10:08,Midday (10:00-16:00),0
+1009,10,9,10:09,Midday (10:00-16:00),0
+1010,10,10,10:10,Midday (10:00-16:00),0
+1011,10,11,10:11,Midday (10:00-16:00),0
+1012,10,12,10:12,Midday (10:00-16:00),0
+1013,10,13,10:13,Midday (10:00-16:00),0
+1014,10,14,10:14,Midday (10:00-16:00),0
+1015,10,15,10:15,Midday (10:00-16:00),0
+1016,10,16,10:16,Midday (10:00-16:00),0
+1017,10,17,10:17,Midday (10:00-16:00),0
+1018,10,18,10:18,Midday (10:00-16:00),0
+1019,10,19,10:19,Midday (10:00-16:00),0
+1020,10,20,10:20,Midday (10:00-16:00),0
+1021,10,21,10:21,Midday (10:00-16:00),0
+1022,10,22,10:22,Midday (10:00-16:00),0
+1023,10,23,10:23,Midday (10:00-16:00),0
+1024,10,24,10:24,Midday (10:00-16:00),0
+1025,10,25,10:25,Midday (10:00-16:00),0
+1026,10,26,10:26,Midday (10:00-16:00),0
+1027,10,27,10:27,Midday (10:00-16:00),0
+1028,10,28,10:28,Midday (10:00-16:00),0
+1029,10,29,10:29,Midday (10:00-16:00),0
+1030,10,30,10:30,Midday (10:00-16:00),0
+1031,10,31,10:31,Midday (10:00-16:00),0
+1032,10,32,10:32,Midday (10:00-16:00),0
+1033,10,33,10:33,Midday (10:00-16:00),0
+1034,10,34,10:34,Midday (10:00-16:00),0
+1035,10,35,10:35,Midday (10:00-16:00),0
+1036,10,36,10:36,Midday (10:00-16:00),0
+1037,10,37,10:37,Midday (10:00-16:00),0
+1038,10,38,10:38,Midday (10:00-16:00),0
+1039,10,39,10:39,Midday (10:00-16:00),0
+1040,10,40,10:40,Midday (10:00-16:00),0
+1041,10,41,10:41,Midday (10:00-16:00),0
+1042,10,42,10:42,Midday (10:00-16:00),0
+1043,10,43,10:43,Midday (10:00-16:00),0
+1044,10,44,10:44,Midday (10:00-16:00),0
+1045,10,45,10:45,Midday (10:00-16:00),0
+1046,10,46,10:46,Midday (10:00-16:00),0
+1047,10,47,10:47,Midday (10:00-16:00),0
+1048,10,48,10:48,Midday (10:00-16:00),0
+1049,10,49,10:49,Midday (10:00-16:00),0
+1050,10,50,10:50,Midday (10:00-16:00),0
+1051,10,51,10:51,Midday (10:00-16:00),0
+1052,10,52,10:52,Midday (10:00-16:00),0
+1053,10,53,10:53,Midday (10:00-16:00),0
+1054,10,54,10:54,Midday (10:00-16:00),0
+1055,10,55,10:55,Midday (10:00-16:00),0
+1056,10,56,10:56,Midday (10:00-16:00),0
+1057,10,57,10:57,Midday (10:00-16:00),0
+1058,10,58,10:58,Midday (10:00-16:00),0
+1059,10,59,10:59,Midday (10:00-16:00),0
+1100,11,0,11:00,Midday (10:00-16:00),0
+1101,11,1,11:01,Midday (10:00-16:00),0
+1102,11,2,11:02,Midday (10:00-16:00),0
+1103,11,3,11:03,Midday (10:00-16:00),0
+1104,11,4,11:04,Midday (10:00-16:00),0
+1105,11,5,11:05,Midday (10:00-16:00),0
+1106,11,6,11:06,Midday (10:00-16:00),0
+1107,11,7,11:07,Midday (10:00-16:00),0
+1108,11,8,11:08,Midday (10:00-16:00),0
+1109,11,9,11:09,Midday (10:00-16:00),0
+1110,11,10,11:10,Midday (10:00-16:00),0
+1111,11,11,11:11,Midday (10:00-16:00),0
+1112,11,12,11:12,Midday (10:00-16:00),0
+1113,11,13,11:13,Midday (10:00-16:00),0
+1114,11,14,11:14,Midday (10:00-16:00),0
+1115,11,15,11:15,Midday (10:00-16:00),0
+1116,11,16,11:16,Midday (10:00-16:00),0
+1117,11,17,11:17,Midday (10:00-16:00),0
+1118,11,18,11:18,Midday (10:00-16:00),0
+1119,11,19,11:19,Midday (10:00-16:00),0
+1120,11,20,11:20,Midday (10:00-16:00),0
+1121,11,21,11:21,Midday (10:00-16:00),0
+1122,11,22,11:22,Midday (10:00-16:00),0
+1123,11,23,11:23,Midday (10:00-16:00),0
+1124,11,24,11:24,Midday (10:00-16:00),0
+1125,11,25,11:25,Midday (10:00-16:00),0
+1126,11,26,11:26,Midday (10:00-16:00),0
+1127,11,27,11:27,Midday (10:00-16:00),0
+1128,11,28,11:28,Midday (10:00-16:00),0
+1129,11,29,11:29,Midday (10:00-16:00),0
+1130,11,30,11:30,Midday (10:00-16:00),0
+1131,11,31,11:31,Midday (10:00-16:00),0
+1132,11,32,11:32,Midday (10:00-16:00),0
+1133,11,33,11:33,Midday (10:00-16:00),0
+1134,11,34,11:34,Midday (10:00-16:00),0
+1135,11,35,11:35,Midday (10:00-16:00),0
+1136,11,36,11:36,Midday (10:00-16:00),0
+1137,11,37,11:37,Midday (10:00-16:00),0
+1138,11,38,11:38,Midday (10:00-16:00),0
+1139,11,39,11:39,Midday (10:00-16:00),0
+1140,11,40,11:40,Midday (10:00-16:00),0
+1141,11,41,11:41,Midday (10:00-16:00),0
+1142,11,42,11:42,Midday (10:00-16:00),0
+1143,11,43,11:43,Midday (10:00-16:00),0
+1144,11,44,11:44,Midday (10:00-16:00),0
+1145,11,45,11:45,Midday (10:00-16:00),0
+1146,11,46,11:46,Midday (10:00-16:00),0
+1147,11,47,11:47,Midday (10:00-16:00),0
+1148,11,48,11:48,Midday (10:00-16:00),0
+1149,11,49,11:49,Midday (10:00-16:00),0
+1150,11,50,11:50,Midday (10:00-16:00),0
+1151,11,51,11:51,Midday (10:00-16:00),0
+1152,11,52,11:52,Midday (10:00-16:00),0
+1153,11,53,11:53,Midday (10:00-16:00),0
+1154,11,54,11:54,Midday (10:00-16:00),0
+1155,11,55,11:55,Midday (10:00-16:00),0
+1156,11,56,11:56,Midday (10:00-16:00),0
+1157,11,57,11:57,Midday (10:00-16:00),0
+1158,11,58,11:58,Midday (10:00-16:00),0
+1159,11,59,11:59,Midday (10:00-16:00),0
+1200,12,0,12:00,Midday (10:00-16:00),0
+1201,12,1,12:01,Midday (10:00-16:00),0
+1202,12,2,12:02,Midday (10:00-16:00),0
+1203,12,3,12:03,Midday (10:00-16:00),0
+1204,12,4,12:04,Midday (10:00-16:00),0
+1205,12,5,12:05,Midday (10:00-16:00),0
+1206,12,6,12:06,Midday (10:00-16:00),0
+1207,12,7,12:07,Midday (10:00-16:00),0
+1208,12,8,12:08,Midday (10:00-16:00),0
+1209,12,9,12:09,Midday (10:00-16:00),0
+1210,12,10,12:10,Midday (10:00-16:00),0
+1211,12,11,12:11,Midday (10:00-16:00),0
+1212,12,12,12:12,Midday (10:00-16:00),0
+1213,12,13,12:13,Midday (10:00-16:00),0
+1214,12,14,12:14,Midday (10:00-16:00),0
+1215,12,15,12:15,Midday (10:00-16:00),0
+1216,12,16,12:16,Midday (10:00-16:00),0
+1217,12,17,12:17,Midday (10:00-16:00),0
+1218,12,18,12:18,Midday (10:00-16:00),0
+1219,12,19,12:19,Midday (10:00-16:00),0
+1220,12,20,12:20,Midday (10:00-16:00),0
+1221,12,21,12:21,Midday (10:00-16:00),0
+1222,12,22,12:22,Midday (10:00-16:00),0
+1223,12,23,12:23,Midday (10:00-16:00),0
+1224,12,24,12:24,Midday (10:00-16:00),0
+1225,12,25,12:25,Midday (10:00-16:00),0
+1226,12,26,12:26,Midday (10:00-16:00),0
+1227,12,27,12:27,Midday (10:00-16:00),0
+1228,12,28,12:28,Midday (10:00-16:00),0
+1229,12,29,12:29,Midday (10:00-16:00),0
+1230,12,30,12:30,Midday (10:00-16:00),0
+1231,12,31,12:31,Midday (10:00-16:00),0
+1232,12,32,12:32,Midday (10:00-16:00),0
+1233,12,33,12:33,Midday (10:00-16:00),0
+1234,12,34,12:34,Midday (10:00-16:00),0
+1235,12,35,12:35,Midday (10:00-16:00),0
+1236,12,36,12:36,Midday (10:00-16:00),0
+1237,12,37,12:37,Midday (10:00-16:00),0
+1238,12,38,12:38,Midday (10:00-16:00),0
+1239,12,39,12:39,Midday (10:00-16:00),0
+1240,12,40,12:40,Midday (10:00-16:00),0
+1241,12,41,12:41,Midday (10:00-16:00),0
+1242,12,42,12:42,Midday (10:00-16:00),0
+1243,12,43,12:43,Midday (10:00-16:00),0
+1244,12,44,12:44,Midday (10:00-16:00),0
+1245,12,45,12:45,Midday (10:00-16:00),0
+1246,12,46,12:46,Midday (10:00-16:00),0
+1247,12,47,12:47,Midday (10:00-16:00),0
+1248,12,48,12:48,Midday (10:00-16:00),0
+1249,12,49,12:49,Midday (10:00-16:00),0
+1250,12,50,12:50,Midday (10:00-16:00),0
+1251,12,51,12:51,Midday (10:00-16:00),0
+1252,12,52,12:52,Midday (10:00-16:00),0
+1253,12,53,12:53,Midday (10:00-16:00),0
+1254,12,54,12:54,Midday (10:00-16:00),0
+1255,12,55,12:55,Midday (10:00-16:00),0
+1256,12,56,12:56,Midday (10:00-16:00),0
+1257,12,57,12:57,Midday (10:00-16:00),0
+1258,12,58,12:58,Midday (10:00-16:00),0
+1259,12,59,12:59,Midday (10:00-16:00),0
+1300,13,0,13:00,Midday (10:00-16:00),0
+1301,13,1,13:01,Midday (10:00-16:00),0
+1302,13,2,13:02,Midday (10:00-16:00),0
+1303,13,3,13:03,Midday (10:00-16:00),0
+1304,13,4,13:04,Midday (10:00-16:00),0
+1305,13,5,13:05,Midday (10:00-16:00),0
+1306,13,6,13:06,Midday (10:00-16:00),0
+1307,13,7,13:07,Midday (10:00-16:00),0
+1308,13,8,13:08,Midday (10:00-16:00),0
+1309,13,9,13:09,Midday (10:00-16:00),0
+1310,13,10,13:10,Midday (10:00-16:00),0
+1311,13,11,13:11,Midday (10:00-16:00),0
+1312,13,12,13:12,Midday (10:00-16:00),0
+1313,13,13,13:13,Midday (10:00-16:00),0
+1314,13,14,13:14,Midday (10:00-16:00),0
+1315,13,15,13:15,Midday (10:00-16:00),0
+1316,13,16,13:16,Midday (10:00-16:00),0
+1317,13,17,13:17,Midday (10:00-16:00),0
+1318,13,18,13:18,Midday (10:00-16:00),0
+1319,13,19,13:19,Midday (10:00-16:00),0
+1320,13,20,13:20,Midday (10:00-16:00),0
+1321,13,21,13:21,Midday (10:00-16:00),0
+1322,13,22,13:22,Midday (10:00-16:00),0
+1323,13,23,13:23,Midday (10:00-16:00),0
+1324,13,24,13:24,Midday (10:00-16:00),0
+1325,13,25,13:25,Midday (10:00-16:00),0
+1326,13,26,13:26,Midday (10:00-16:00),0
+1327,13,27,13:27,Midday (10:00-16:00),0
+1328,13,28,13:28,Midday (10:00-16:00),0
+1329,13,29,13:29,Midday (10:00-16:00),0
+1330,13,30,13:30,Midday (10:00-16:00),0
+1331,13,31,13:31,Midday (10:00-16:00),0
+1332,13,32,13:32,Midday (10:00-16:00),0
+1333,13,33,13:33,Midday (10:00-16:00),0
+1334,13,34,13:34,Midday (10:00-16:00),0
+1335,13,35,13:35,Midday (10:00-16:00),0
+1336,13,36,13:36,Midday (10:00-16:00),0
+1337,13,37,13:37,Midday (10:00-16:00),0
+1338,13,38,13:38,Midday (10:00-16:00),0
+1339,13,39,13:39,Midday (10:00-16:00),0
+1340,13,40,13:40,Midday (10:00-16:00),0
+1341,13,41,13:41,Midday (10:00-16:00),0
+1342,13,42,13:42,Midday (10:00-16:00),0
+1343,13,43,13:43,Midday (10:00-16:00),0
+1344,13,44,13:44,Midday (10:00-16:00),0
+1345,13,45,13:45,Midday (10:00-16:00),0
+1346,13,46,13:46,Midday (10:00-16:00),0
+1347,13,47,13:47,Midday (10:00-16:00),0
+1348,13,48,13:48,Midday (10:00-16:00),0
+1349,13,49,13:49,Midday (10:00-16:00),0
+1350,13,50,13:50,Midday (10:00-16:00),0
+1351,13,51,13:51,Midday (10:00-16:00),0
+1352,13,52,13:52,Midday (10:00-16:00),0
+1353,13,53,13:53,Midday (10:00-16:00),0
+1354,13,54,13:54,Midday (10:00-16:00),0
+1355,13,55,13:55,Midday (10:00-16:00),0
+1356,13,56,13:56,Midday (10:00-16:00),0
+1357,13,57,13:57,Midday (10:00-16:00),0
+1358,13,58,13:58,Midday (10:00-16:00),0
+1359,13,59,13:59,Midday (10:00-16:00),0
+1400,14,0,14:00,Midday (10:00-16:00),0
+1401,14,1,14:01,Midday (10:00-16:00),0
+1402,14,2,14:02,Midday (10:00-16:00),0
+1403,14,3,14:03,Midday (10:00-16:00),0
+1404,14,4,14:04,Midday (10:00-16:00),0
+1405,14,5,14:05,Midday (10:00-16:00),0
+1406,14,6,14:06,Midday (10:00-16:00),0
+1407,14,7,14:07,Midday (10:00-16:00),0
+1408,14,8,14:08,Midday (10:00-16:00),0
+1409,14,9,14:09,Midday (10:00-16:00),0
+1410,14,10,14:10,Midday (10:00-16:00),0
+1411,14,11,14:11,Midday (10:00-16:00),0
+1412,14,12,14:12,Midday (10:00-16:00),0
+1413,14,13,14:13,Midday (10:00-16:00),0
+1414,14,14,14:14,Midday (10:00-16:00),0
+1415,14,15,14:15,Midday (10:00-16:00),0
+1416,14,16,14:16,Midday (10:00-16:00),0
+1417,14,17,14:17,Midday (10:00-16:00),0
+1418,14,18,14:18,Midday (10:00-16:00),0
+1419,14,19,14:19,Midday (10:00-16:00),0
+1420,14,20,14:20,Midday (10:00-16:00),0
+1421,14,21,14:21,Midday (10:00-16:00),0
+1422,14,22,14:22,Midday (10:00-16:00),0
+1423,14,23,14:23,Midday (10:00-16:00),0
+1424,14,24,14:24,Midday (10:00-16:00),0
+1425,14,25,14:25,Midday (10:00-16:00),0
+1426,14,26,14:26,Midday (10:00-16:00),0
+1427,14,27,14:27,Midday (10:00-16:00),0
+1428,14,28,14:28,Midday (10:00-16:00),0
+1429,14,29,14:29,Midday (10:00-16:00),0
+1430,14,30,14:30,Midday (10:00-16:00),0
+1431,14,31,14:31,Midday (10:00-16:00),0
+1432,14,32,14:32,Midday (10:00-16:00),0
+1433,14,33,14:33,Midday (10:00-16:00),0
+1434,14,34,14:34,Midday (10:00-16:00),0
+1435,14,35,14:35,Midday (10:00-16:00),0
+1436,14,36,14:36,Midday (10:00-16:00),0
+1437,14,37,14:37,Midday (10:00-16:00),0
+1438,14,38,14:38,Midday (10:00-16:00),0
+1439,14,39,14:39,Midday (10:00-16:00),0
+1440,14,40,14:40,Midday (10:00-16:00),0
+1441,14,41,14:41,Midday (10:00-16:00),0
+1442,14,42,14:42,Midday (10:00-16:00),0
+1443,14,43,14:43,Midday (10:00-16:00),0
+1444,14,44,14:44,Midday (10:00-16:00),0
+1445,14,45,14:45,Midday (10:00-16:00),0
+1446,14,46,14:46,Midday (10:00-16:00),0
+1447,14,47,14:47,Midday (10:00-16:00),0
+1448,14,48,14:48,Midday (10:00-16:00),0
+1449,14,49,14:49,Midday (10:00-16:00),0
+1450,14,50,14:50,Midday (10:00-16:00),0
+1451,14,51,14:51,Midday (10:00-16:00),0
+1452,14,52,14:52,Midday (10:00-16:00),0
+1453,14,53,14:53,Midday (10:00-16:00),0
+1454,14,54,14:54,Midday (10:00-16:00),0
+1455,14,55,14:55,Midday (10:00-16:00),0
+1456,14,56,14:56,Midday (10:00-16:00),0
+1457,14,57,14:57,Midday (10:00-16:00),0
+1458,14,58,14:58,Midday (10:00-16:00),0
+1459,14,59,14:59,Midday (10:00-16:00),0
+1500,15,0,15:00,Midday (10:00-16:00),0
+1501,15,1,15:01,Midday (10:00-16:00),0
+1502,15,2,15:02,Midday (10:00-16:00),0
+1503,15,3,15:03,Midday (10:00-16:00),0
+1504,15,4,15:04,Midday (10:00-16:00),0
+1505,15,5,15:05,Midday (10:00-16:00),0
+1506,15,6,15:06,Midday (10:00-16:00),0
+1507,15,7,15:07,Midday (10:00-16:00),0
+1508,15,8,15:08,Midday (10:00-16:00),0
+1509,15,9,15:09,Midday (10:00-16:00),0
+1510,15,10,15:10,Midday (10:00-16:00),0
+1511,15,11,15:11,Midday (10:00-16:00),0
+1512,15,12,15:12,Midday (10:00-16:00),0
+1513,15,13,15:13,Midday (10:00-16:00),0
+1514,15,14,15:14,Midday (10:00-16:00),0
+1515,15,15,15:15,Midday (10:00-16:00),0
+1516,15,16,15:16,Midday (10:00-16:00),0
+1517,15,17,15:17,Midday (10:00-16:00),0
+1518,15,18,15:18,Midday (10:00-16:00),0
+1519,15,19,15:19,Midday (10:00-16:00),0
+1520,15,20,15:20,Midday (10:00-16:00),0
+1521,15,21,15:21,Midday (10:00-16:00),0
+1522,15,22,15:22,Midday (10:00-16:00),0
+1523,15,23,15:23,Midday (10:00-16:00),0
+1524,15,24,15:24,Midday (10:00-16:00),0
+1525,15,25,15:25,Midday (10:00-16:00),0
+1526,15,26,15:26,Midday (10:00-16:00),0
+1527,15,27,15:27,Midday (10:00-16:00),0
+1528,15,28,15:28,Midday (10:00-16:00),0
+1529,15,29,15:29,Midday (10:00-16:00),0
+1530,15,30,15:30,Midday (10:00-16:00),0
+1531,15,31,15:31,Midday (10:00-16:00),0
+1532,15,32,15:32,Midday (10:00-16:00),0
+1533,15,33,15:33,Midday (10:00-16:00),0
+1534,15,34,15:34,Midday (10:00-16:00),0
+1535,15,35,15:35,Midday (10:00-16:00),0
+1536,15,36,15:36,Midday (10:00-16:00),0
+1537,15,37,15:37,Midday (10:00-16:00),0
+1538,15,38,15:38,Midday (10:00-16:00),0
+1539,15,39,15:39,Midday (10:00-16:00),0
+1540,15,40,15:40,Midday (10:00-16:00),0
+1541,15,41,15:41,Midday (10:00-16:00),0
+1542,15,42,15:42,Midday (10:00-16:00),0
+1543,15,43,15:43,Midday (10:00-16:00),0
+1544,15,44,15:44,Midday (10:00-16:00),0
+1545,15,45,15:45,Midday (10:00-16:00),0
+1546,15,46,15:46,Midday (10:00-16:00),0
+1547,15,47,15:47,Midday (10:00-16:00),0
+1548,15,48,15:48,Midday (10:00-16:00),0
+1549,15,49,15:49,Midday (10:00-16:00),0
+1550,15,50,15:50,Midday (10:00-16:00),0
+1551,15,51,15:51,Midday (10:00-16:00),0
+1552,15,52,15:52,Midday (10:00-16:00),0
+1553,15,53,15:53,Midday (10:00-16:00),0
+1554,15,54,15:54,Midday (10:00-16:00),0
+1555,15,55,15:55,Midday (10:00-16:00),0
+1556,15,56,15:56,Midday (10:00-16:00),0
+1557,15,57,15:57,Midday (10:00-16:00),0
+1558,15,58,15:58,Midday (10:00-16:00),0
+1559,15,59,15:59,Midday (10:00-16:00),0
+1600,16,0,16:00,Evening Rush (16:00-20:00),1
+1601,16,1,16:01,Evening Rush (16:00-20:00),1
+1602,16,2,16:02,Evening Rush (16:00-20:00),1
+1603,16,3,16:03,Evening Rush (16:00-20:00),1
+1604,16,4,16:04,Evening Rush (16:00-20:00),1
+1605,16,5,16:05,Evening Rush (16:00-20:00),1
+1606,16,6,16:06,Evening Rush (16:00-20:00),1
+1607,16,7,16:07,Evening Rush (16:00-20:00),1
+1608,16,8,16:08,Evening Rush (16:00-20:00),1
+1609,16,9,16:09,Evening Rush (16:00-20:00),1
+1610,16,10,16:10,Evening Rush (16:00-20:00),1
+1611,16,11,16:11,Evening Rush (16:00-20:00),1
+1612,16,12,16:12,Evening Rush (16:00-20:00),1
+1613,16,13,16:13,Evening Rush (16:00-20:00),1
+1614,16,14,16:14,Evening Rush (16:00-20:00),1
+1615,16,15,16:15,Evening Rush (16:00-20:00),1
+1616,16,16,16:16,Evening Rush (16:00-20:00),1
+1617,16,17,16:17,Evening Rush (16:00-20:00),1
+1618,16,18,16:18,Evening Rush (16:00-20:00),1
+1619,16,19,16:19,Evening Rush (16:00-20:00),1
+1620,16,20,16:20,Evening Rush (16:00-20:00),1
+1621,16,21,16:21,Evening Rush (16:00-20:00),1
+1622,16,22,16:22,Evening Rush (16:00-20:00),1
+1623,16,23,16:23,Evening Rush (16:00-20:00),1
+1624,16,24,16:24,Evening Rush (16:00-20:00),1
+1625,16,25,16:25,Evening Rush (16:00-20:00),1
+1626,16,26,16:26,Evening Rush (16:00-20:00),1
+1627,16,27,16:27,Evening Rush (16:00-20:00),1
+1628,16,28,16:28,Evening Rush (16:00-20:00),1
+1629,16,29,16:29,Evening Rush (16:00-20:00),1
+1630,16,30,16:30,Evening Rush (16:00-20:00),1
+1631,16,31,16:31,Evening Rush (16:00-20:00),1
+1632,16,32,16:32,Evening Rush (16:00-20:00),1
+1633,16,33,16:33,Evening Rush (16:00-20:00),1
+1634,16,34,16:34,Evening Rush (16:00-20:00),1
+1635,16,35,16:35,Evening Rush (16:00-20:00),1
+1636,16,36,16:36,Evening Rush (16:00-20:00),1
+1637,16,37,16:37,Evening Rush (16:00-20:00),1
+1638,16,38,16:38,Evening Rush (16:00-20:00),1
+1639,16,39,16:39,Evening Rush (16:00-20:00),1
+1640,16,40,16:40,Evening Rush (16:00-20:00),1
+1641,16,41,16:41,Evening Rush (16:00-20:00),1
+1642,16,42,16:42,Evening Rush (16:00-20:00),1
+1643,16,43,16:43,Evening Rush (16:00-20:00),1
+1644,16,44,16:44,Evening Rush (16:00-20:00),1
+1645,16,45,16:45,Evening Rush (16:00-20:00),1
+1646,16,46,16:46,Evening Rush (16:00-20:00),1
+1647,16,47,16:47,Evening Rush (16:00-20:00),1
+1648,16,48,16:48,Evening Rush (16:00-20:00),1
+1649,16,49,16:49,Evening Rush (16:00-20:00),1
+1650,16,50,16:50,Evening Rush (16:00-20:00),1
+1651,16,51,16:51,Evening Rush (16:00-20:00),1
+1652,16,52,16:52,Evening Rush (16:00-20:00),1
+1653,16,53,16:53,Evening Rush (16:00-20:00),1
+1654,16,54,16:54,Evening Rush (16:00-20:00),1
+1655,16,55,16:55,Evening Rush (16:00-20:00),1
+1656,16,56,16:56,Evening Rush (16:00-20:00),1
+1657,16,57,16:57,Evening Rush (16:00-20:00),1
+1658,16,58,16:58,Evening Rush (16:00-20:00),1
+1659,16,59,16:59,Evening Rush (16:00-20:00),1
+1700,17,0,17:00,Evening Rush (16:00-20:00),1
+1701,17,1,17:01,Evening Rush (16:00-20:00),1
+1702,17,2,17:02,Evening Rush (16:00-20:00),1
+1703,17,3,17:03,Evening Rush (16:00-20:00),1
+1704,17,4,17:04,Evening Rush (16:00-20:00),1
+1705,17,5,17:05,Evening Rush (16:00-20:00),1
+1706,17,6,17:06,Evening Rush (16:00-20:00),1
+1707,17,7,17:07,Evening Rush (16:00-20:00),1
+1708,17,8,17:08,Evening Rush (16:00-20:00),1
+1709,17,9,17:09,Evening Rush (16:00-20:00),1
+1710,17,10,17:10,Evening Rush (16:00-20:00),1
+1711,17,11,17:11,Evening Rush (16:00-20:00),1
+1712,17,12,17:12,Evening Rush (16:00-20:00),1
+1713,17,13,17:13,Evening Rush (16:00-20:00),1
+1714,17,14,17:14,Evening Rush (16:00-20:00),1
+1715,17,15,17:15,Evening Rush (16:00-20:00),1
+1716,17,16,17:16,Evening Rush (16:00-20:00),1
+1717,17,17,17:17,Evening Rush (16:00-20:00),1
+1718,17,18,17:18,Evening Rush (16:00-20:00),1
+1719,17,19,17:19,Evening Rush (16:00-20:00),1
+1720,17,20,17:20,Evening Rush (16:00-20:00),1
+1721,17,21,17:21,Evening Rush (16:00-20:00),1
+1722,17,22,17:22,Evening Rush (16:00-20:00),1
+1723,17,23,17:23,Evening Rush (16:00-20:00),1
+1724,17,24,17:24,Evening Rush (16:00-20:00),1
+1725,17,25,17:25,Evening Rush (16:00-20:00),1
+1726,17,26,17:26,Evening Rush (16:00-20:00),1
+1727,17,27,17:27,Evening Rush (16:00-20:00),1
+1728,17,28,17:28,Evening Rush (16:00-20:00),1
+1729,17,29,17:29,Evening Rush (16:00-20:00),1
+1730,17,30,17:30,Evening Rush (16:00-20:00),1
+1731,17,31,17:31,Evening Rush (16:00-20:00),1
+1732,17,32,17:32,Evening Rush (16:00-20:00),1
+1733,17,33,17:33,Evening Rush (16:00-20:00),1
+1734,17,34,17:34,Evening Rush (16:00-20:00),1
+1735,17,35,17:35,Evening Rush (16:00-20:00),1
+1736,17,36,17:36,Evening Rush (16:00-20:00),1
+1737,17,37,17:37,Evening Rush (16:00-20:00),1
+1738,17,38,17:38,Evening Rush (16:00-20:00),1
+1739,17,39,17:39,Evening Rush (16:00-20:00),1
+1740,17,40,17:40,Evening Rush (16:00-20:00),1
+1741,17,41,17:41,Evening Rush (16:00-20:00),1
+1742,17,42,17:42,Evening Rush (16:00-20:00),1
+1743,17,43,17:43,Evening Rush (16:00-20:00),1
+1744,17,44,17:44,Evening Rush (16:00-20:00),1
+1745,17,45,17:45,Evening Rush (16:00-20:00),1
+1746,17,46,17:46,Evening Rush (16:00-20:00),1
+1747,17,47,17:47,Evening Rush (16:00-20:00),1
+1748,17,48,17:48,Evening Rush (16:00-20:00),1
+1749,17,49,17:49,Evening Rush (16:00-20:00),1
+1750,17,50,17:50,Evening Rush (16:00-20:00),1
+1751,17,51,17:51,Evening Rush (16:00-20:00),1
+1752,17,52,17:52,Evening Rush (16:00-20:00),1
+1753,17,53,17:53,Evening Rush (16:00-20:00),1
+1754,17,54,17:54,Evening Rush (16:00-20:00),1
+1755,17,55,17:55,Evening Rush (16:00-20:00),1
+1756,17,56,17:56,Evening Rush (16:00-20:00),1
+1757,17,57,17:57,Evening Rush (16:00-20:00),1
+1758,17,58,17:58,Evening Rush (16:00-20:00),1
+1759,17,59,17:59,Evening Rush (16:00-20:00),1
+1800,18,0,18:00,Evening Rush (16:00-20:00),1
+1801,18,1,18:01,Evening Rush (16:00-20:00),1
+1802,18,2,18:02,Evening Rush (16:00-20:00),1
+1803,18,3,18:03,Evening Rush (16:00-20:00),1
+1804,18,4,18:04,Evening Rush (16:00-20:00),1
+1805,18,5,18:05,Evening Rush (16:00-20:00),1
+1806,18,6,18:06,Evening Rush (16:00-20:00),1
+1807,18,7,18:07,Evening Rush (16:00-20:00),1
+1808,18,8,18:08,Evening Rush (16:00-20:00),1
+1809,18,9,18:09,Evening Rush (16:00-20:00),1
+1810,18,10,18:10,Evening Rush (16:00-20:00),1
+1811,18,11,18:11,Evening Rush (16:00-20:00),1
+1812,18,12,18:12,Evening Rush (16:00-20:00),1
+1813,18,13,18:13,Evening Rush (16:00-20:00),1
+1814,18,14,18:14,Evening Rush (16:00-20:00),1
+1815,18,15,18:15,Evening Rush (16:00-20:00),1
+1816,18,16,18:16,Evening Rush (16:00-20:00),1
+1817,18,17,18:17,Evening Rush (16:00-20:00),1
+1818,18,18,18:18,Evening Rush (16:00-20:00),1
+1819,18,19,18:19,Evening Rush (16:00-20:00),1
+1820,18,20,18:20,Evening Rush (16:00-20:00),1
+1821,18,21,18:21,Evening Rush (16:00-20:00),1
+1822,18,22,18:22,Evening Rush (16:00-20:00),1
+1823,18,23,18:23,Evening Rush (16:00-20:00),1
+1824,18,24,18:24,Evening Rush (16:00-20:00),1
+1825,18,25,18:25,Evening Rush (16:00-20:00),1
+1826,18,26,18:26,Evening Rush (16:00-20:00),1
+1827,18,27,18:27,Evening Rush (16:00-20:00),1
+1828,18,28,18:28,Evening Rush (16:00-20:00),1
+1829,18,29,18:29,Evening Rush (16:00-20:00),1
+1830,18,30,18:30,Evening Rush (16:00-20:00),1
+1831,18,31,18:31,Evening Rush (16:00-20:00),1
+1832,18,32,18:32,Evening Rush (16:00-20:00),1
+1833,18,33,18:33,Evening Rush (16:00-20:00),1
+1834,18,34,18:34,Evening Rush (16:00-20:00),1
+1835,18,35,18:35,Evening Rush (16:00-20:00),1
+1836,18,36,18:36,Evening Rush (16:00-20:00),1
+1837,18,37,18:37,Evening Rush (16:00-20:00),1
+1838,18,38,18:38,Evening Rush (16:00-20:00),1
+1839,18,39,18:39,Evening Rush (16:00-20:00),1
+1840,18,40,18:40,Evening Rush (16:00-20:00),1
+1841,18,41,18:41,Evening Rush (16:00-20:00),1
+1842,18,42,18:42,Evening Rush (16:00-20:00),1
+1843,18,43,18:43,Evening Rush (16:00-20:00),1
+1844,18,44,18:44,Evening Rush (16:00-20:00),1
+1845,18,45,18:45,Evening Rush (16:00-20:00),1
+1846,18,46,18:46,Evening Rush (16:00-20:00),1
+1847,18,47,18:47,Evening Rush (16:00-20:00),1
+1848,18,48,18:48,Evening Rush (16:00-20:00),1
+1849,18,49,18:49,Evening Rush (16:00-20:00),1
+1850,18,50,18:50,Evening Rush (16:00-20:00),1
+1851,18,51,18:51,Evening Rush (16:00-20:00),1
+1852,18,52,18:52,Evening Rush (16:00-20:00),1
+1853,18,53,18:53,Evening Rush (16:00-20:00),1
+1854,18,54,18:54,Evening Rush (16:00-20:00),1
+1855,18,55,18:55,Evening Rush (16:00-20:00),1
+1856,18,56,18:56,Evening Rush (16:00-20:00),1
+1857,18,57,18:57,Evening Rush (16:00-20:00),1
+1858,18,58,18:58,Evening Rush (16:00-20:00),1
+1859,18,59,18:59,Evening Rush (16:00-20:00),1
+1900,19,0,19:00,Evening Rush (16:00-20:00),1
+1901,19,1,19:01,Evening Rush (16:00-20:00),1
+1902,19,2,19:02,Evening Rush (16:00-20:00),1
+1903,19,3,19:03,Evening Rush (16:00-20:00),1
+1904,19,4,19:04,Evening Rush (16:00-20:00),1
+1905,19,5,19:05,Evening Rush (16:00-20:00),1
+1906,19,6,19:06,Evening Rush (16:00-20:00),1
+1907,19,7,19:07,Evening Rush (16:00-20:00),1
+1908,19,8,19:08,Evening Rush (16:00-20:00),1
+1909,19,9,19:09,Evening Rush (16:00-20:00),1
+1910,19,10,19:10,Evening Rush (16:00-20:00),1
+1911,19,11,19:11,Evening Rush (16:00-20:00),1
+1912,19,12,19:12,Evening Rush (16:00-20:00),1
+1913,19,13,19:13,Evening Rush (16:00-20:00),1
+1914,19,14,19:14,Evening Rush (16:00-20:00),1
+1915,19,15,19:15,Evening Rush (16:00-20:00),1
+1916,19,16,19:16,Evening Rush (16:00-20:00),1
+1917,19,17,19:17,Evening Rush (16:00-20:00),1
+1918,19,18,19:18,Evening Rush (16:00-20:00),1
+1919,19,19,19:19,Evening Rush (16:00-20:00),1
+1920,19,20,19:20,Evening Rush (16:00-20:00),1
+1921,19,21,19:21,Evening Rush (16:00-20:00),1
+1922,19,22,19:22,Evening Rush (16:00-20:00),1
+1923,19,23,19:23,Evening Rush (16:00-20:00),1
+1924,19,24,19:24,Evening Rush (16:00-20:00),1
+1925,19,25,19:25,Evening Rush (16:00-20:00),1
+1926,19,26,19:26,Evening Rush (16:00-20:00),1
+1927,19,27,19:27,Evening Rush (16:00-20:00),1
+1928,19,28,19:28,Evening Rush (16:00-20:00),1
+1929,19,29,19:29,Evening Rush (16:00-20:00),1
+1930,19,30,19:30,Evening Rush (16:00-20:00),1
+1931,19,31,19:31,Evening Rush (16:00-20:00),1
+1932,19,32,19:32,Evening Rush (16:00-20:00),1
+1933,19,33,19:33,Evening Rush (16:00-20:00),1
+1934,19,34,19:34,Evening Rush (16:00-20:00),1
+1935,19,35,19:35,Evening Rush (16:00-20:00),1
+1936,19,36,19:36,Evening Rush (16:00-20:00),1
+1937,19,37,19:37,Evening Rush (16:00-20:00),1
+1938,19,38,19:38,Evening Rush (16:00-20:00),1
+1939,19,39,19:39,Evening Rush (16:00-20:00),1
+1940,19,40,19:40,Evening Rush (16:00-20:00),1
+1941,19,41,19:41,Evening Rush (16:00-20:00),1
+1942,19,42,19:42,Evening Rush (16:00-20:00),1
+1943,19,43,19:43,Evening Rush (16:00-20:00),1
+1944,19,44,19:44,Evening Rush (16:00-20:00),1
+1945,19,45,19:45,Evening Rush (16:00-20:00),1
+1946,19,46,19:46,Evening Rush (16:00-20:00),1
+1947,19,47,19:47,Evening Rush (16:00-20:00),1
+1948,19,48,19:48,Evening Rush (16:00-20:00),1
+1949,19,49,19:49,Evening Rush (16:00-20:00),1
+1950,19,50,19:50,Evening Rush (16:00-20:00),1
+1951,19,51,19:51,Evening Rush (16:00-20:00),1
+1952,19,52,19:52,Evening Rush (16:00-20:00),1
+1953,19,53,19:53,Evening Rush (16:00-20:00),1
+1954,19,54,19:54,Evening Rush (16:00-20:00),1
+1955,19,55,19:55,Evening Rush (16:00-20:00),1
+1956,19,56,19:56,Evening Rush (16:00-20:00),1
+1957,19,57,19:57,Evening Rush (16:00-20:00),1
+1958,19,58,19:58,Evening Rush (16:00-20:00),1
+1959,19,59,19:59,Evening Rush (16:00-20:00),1
+2000,20,0,20:00,Night (20:00-24:00),0
+2001,20,1,20:01,Night (20:00-24:00),0
+2002,20,2,20:02,Night (20:00-24:00),0
+2003,20,3,20:03,Night (20:00-24:00),0
+2004,20,4,20:04,Night (20:00-24:00),0
+2005,20,5,20:05,Night (20:00-24:00),0
+2006,20,6,20:06,Night (20:00-24:00),0
+2007,20,7,20:07,Night (20:00-24:00),0
+2008,20,8,20:08,Night (20:00-24:00),0
+2009,20,9,20:09,Night (20:00-24:00),0
+2010,20,10,20:10,Night (20:00-24:00),0
+2011,20,11,20:11,Night (20:00-24:00),0
+2012,20,12,20:12,Night (20:00-24:00),0
+2013,20,13,20:13,Night (20:00-24:00),0
+2014,20,14,20:14,Night (20:00-24:00),0
+2015,20,15,20:15,Night (20:00-24:00),0
+2016,20,16,20:16,Night (20:00-24:00),0
+2017,20,17,20:17,Night (20:00-24:00),0
+2018,20,18,20:18,Night (20:00-24:00),0
+2019,20,19,20:19,Night (20:00-24:00),0
+2020,20,20,20:20,Night (20:00-24:00),0
+2021,20,21,20:21,Night (20:00-24:00),0
+2022,20,22,20:22,Night (20:00-24:00),0
+2023,20,23,20:23,Night (20:00-24:00),0
+2024,20,24,20:24,Night (20:00-24:00),0
+2025,20,25,20:25,Night (20:00-24:00),0
+2026,20,26,20:26,Night (20:00-24:00),0
+2027,20,27,20:27,Night (20:00-24:00),0
+2028,20,28,20:28,Night (20:00-24:00),0
+2029,20,29,20:29,Night (20:00-24:00),0
+2030,20,30,20:30,Night (20:00-24:00),0
+2031,20,31,20:31,Night (20:00-24:00),0
+2032,20,32,20:32,Night (20:00-24:00),0
+2033,20,33,20:33,Night (20:00-24:00),0
+2034,20,34,20:34,Night (20:00-24:00),0
+2035,20,35,20:35,Night (20:00-24:00),0
+2036,20,36,20:36,Night (20:00-24:00),0
+2037,20,37,20:37,Night (20:00-24:00),0
+2038,20,38,20:38,Night (20:00-24:00),0
+2039,20,39,20:39,Night (20:00-24:00),0
+2040,20,40,20:40,Night (20:00-24:00),0
+2041,20,41,20:41,Night (20:00-24:00),0
+2042,20,42,20:42,Night (20:00-24:00),0
+2043,20,43,20:43,Night (20:00-24:00),0
+2044,20,44,20:44,Night (20:00-24:00),0
+2045,20,45,20:45,Night (20:00-24:00),0
+2046,20,46,20:46,Night (20:00-24:00),0
+2047,20,47,20:47,Night (20:00-24:00),0
+2048,20,48,20:48,Night (20:00-24:00),0
+2049,20,49,20:49,Night (20:00-24:00),0
+2050,20,50,20:50,Night (20:00-24:00),0
+2051,20,51,20:51,Night (20:00-24:00),0
+2052,20,52,20:52,Night (20:00-24:00),0
+2053,20,53,20:53,Night (20:00-24:00),0
+2054,20,54,20:54,Night (20:00-24:00),0
+2055,20,55,20:55,Night (20:00-24:00),0
+2056,20,56,20:56,Night (20:00-24:00),0
+2057,20,57,20:57,Night (20:00-24:00),0
+2058,20,58,20:58,Night (20:00-24:00),0
+2059,20,59,20:59,Night (20:00-24:00),0
+2100,21,0,21:00,Night (20:00-24:00),0
+2101,21,1,21:01,Night (20:00-24:00),0
+2102,21,2,21:02,Night (20:00-24:00),0
+2103,21,3,21:03,Night (20:00-24:00),0
+2104,21,4,21:04,Night (20:00-24:00),0
+2105,21,5,21:05,Night (20:00-24:00),0
+2106,21,6,21:06,Night (20:00-24:00),0
+2107,21,7,21:07,Night (20:00-24:00),0
+2108,21,8,21:08,Night (20:00-24:00),0
+2109,21,9,21:09,Night (20:00-24:00),0
+2110,21,10,21:10,Night (20:00-24:00),0
+2111,21,11,21:11,Night (20:00-24:00),0
+2112,21,12,21:12,Night (20:00-24:00),0
+2113,21,13,21:13,Night (20:00-24:00),0
+2114,21,14,21:14,Night (20:00-24:00),0
+2115,21,15,21:15,Night (20:00-24:00),0
+2116,21,16,21:16,Night (20:00-24:00),0
+2117,21,17,21:17,Night (20:00-24:00),0
+2118,21,18,21:18,Night (20:00-24:00),0
+2119,21,19,21:19,Night (20:00-24:00),0
+2120,21,20,21:20,Night (20:00-24:00),0
+2121,21,21,21:21,Night (20:00-24:00),0
+2122,21,22,21:22,Night (20:00-24:00),0
+2123,21,23,21:23,Night (20:00-24:00),0
+2124,21,24,21:24,Night (20:00-24:00),0
+2125,21,25,21:25,Night (20:00-24:00),0
+2126,21,26,21:26,Night (20:00-24:00),0
+2127,21,27,21:27,Night (20:00-24:00),0
+2128,21,28,21:28,Night (20:00-24:00),0
+2129,21,29,21:29,Night (20:00-24:00),0
+2130,21,30,21:30,Night (20:00-24:00),0
+2131,21,31,21:31,Night (20:00-24:00),0
+2132,21,32,21:32,Night (20:00-24:00),0
+2133,21,33,21:33,Night (20:00-24:00),0
+2134,21,34,21:34,Night (20:00-24:00),0
+2135,21,35,21:35,Night (20:00-24:00),0
+2136,21,36,21:36,Night (20:00-24:00),0
+2137,21,37,21:37,Night (20:00-24:00),0
+2138,21,38,21:38,Night (20:00-24:00),0
+2139,21,39,21:39,Night (20:00-24:00),0
+2140,21,40,21:40,Night (20:00-24:00),0
+2141,21,41,21:41,Night (20:00-24:00),0
+2142,21,42,21:42,Night (20:00-24:00),0
+2143,21,43,21:43,Night (20:00-24:00),0
+2144,21,44,21:44,Night (20:00-24:00),0
+2145,21,45,21:45,Night (20:00-24:00),0
+2146,21,46,21:46,Night (20:00-24:00),0
+2147,21,47,21:47,Night (20:00-24:00),0
+2148,21,48,21:48,Night (20:00-24:00),0
+2149,21,49,21:49,Night (20:00-24:00),0
+2150,21,50,21:50,Night (20:00-24:00),0
+2151,21,51,21:51,Night (20:00-24:00),0
+2152,21,52,21:52,Night (20:00-24:00),0
+2153,21,53,21:53,Night (20:00-24:00),0
+2154,21,54,21:54,Night (20:00-24:00),0
+2155,21,55,21:55,Night (20:00-24:00),0
+2156,21,56,21:56,Night (20:00-24:00),0
+2157,21,57,21:57,Night (20:00-24:00),0
+2158,21,58,21:58,Night (20:00-24:00),0
+2159,21,59,21:59,Night (20:00-24:00),0
+2200,22,0,22:00,Night (20:00-24:00),0
+2201,22,1,22:01,Night (20:00-24:00),0
+2202,22,2,22:02,Night (20:00-24:00),0
+2203,22,3,22:03,Night (20:00-24:00),0
+2204,22,4,22:04,Night (20:00-24:00),0
+2205,22,5,22:05,Night (20:00-24:00),0
+2206,22,6,22:06,Night (20:00-24:00),0
+2207,22,7,22:07,Night (20:00-24:00),0
+2208,22,8,22:08,Night (20:00-24:00),0
+2209,22,9,22:09,Night (20:00-24:00),0
+2210,22,10,22:10,Night (20:00-24:00),0
+2211,22,11,22:11,Night (20:00-24:00),0
+2212,22,12,22:12,Night (20:00-24:00),0
+2213,22,13,22:13,Night (20:00-24:00),0
+2214,22,14,22:14,Night (20:00-24:00),0
+2215,22,15,22:15,Night (20:00-24:00),0
+2216,22,16,22:16,Night (20:00-24:00),0
+2217,22,17,22:17,Night (20:00-24:00),0
+2218,22,18,22:18,Night (20:00-24:00),0
+2219,22,19,22:19,Night (20:00-24:00),0
+2220,22,20,22:20,Night (20:00-24:00),0
+2221,22,21,22:21,Night (20:00-24:00),0
+2222,22,22,22:22,Night (20:00-24:00),0
+2223,22,23,22:23,Night (20:00-24:00),0
+2224,22,24,22:24,Night (20:00-24:00),0
+2225,22,25,22:25,Night (20:00-24:00),0
+2226,22,26,22:26,Night (20:00-24:00),0
+2227,22,27,22:27,Night (20:00-24:00),0
+2228,22,28,22:28,Night (20:00-24:00),0
+2229,22,29,22:29,Night (20:00-24:00),0
+2230,22,30,22:30,Night (20:00-24:00),0
+2231,22,31,22:31,Night (20:00-24:00),0
+2232,22,32,22:32,Night (20:00-24:00),0
+2233,22,33,22:33,Night (20:00-24:00),0
+2234,22,34,22:34,Night (20:00-24:00),0
+2235,22,35,22:35,Night (20:00-24:00),0
+2236,22,36,22:36,Night (20:00-24:00),0
+2237,22,37,22:37,Night (20:00-24:00),0
+2238,22,38,22:38,Night (20:00-24:00),0
+2239,22,39,22:39,Night (20:00-24:00),0
+2240,22,40,22:40,Night (20:00-24:00),0
+2241,22,41,22:41,Night (20:00-24:00),0
+2242,22,42,22:42,Night (20:00-24:00),0
+2243,22,43,22:43,Night (20:00-24:00),0
+2244,22,44,22:44,Night (20:00-24:00),0
+2245,22,45,22:45,Night (20:00-24:00),0
+2246,22,46,22:46,Night (20:00-24:00),0
+2247,22,47,22:47,Night (20:00-24:00),0
+2248,22,48,22:48,Night (20:00-24:00),0
+2249,22,49,22:49,Night (20:00-24:00),0
+2250,22,50,22:50,Night (20:00-24:00),0
+2251,22,51,22:51,Night (20:00-24:00),0
+2252,22,52,22:52,Night (20:00-24:00),0
+2253,22,53,22:53,Night (20:00-24:00),0
+2254,22,54,22:54,Night (20:00-24:00),0
+2255,22,55,22:55,Night (20:00-24:00),0
+2256,22,56,22:56,Night (20:00-24:00),0
+2257,22,57,22:57,Night (20:00-24:00),0
+2258,22,58,22:58,Night (20:00-24:00),0
+2259,22,59,22:59,Night (20:00-24:00),0
+2300,23,0,23:00,Night (20:00-24:00),0
+2301,23,1,23:01,Night (20:00-24:00),0
+2302,23,2,23:02,Night (20:00-24:00),0
+2303,23,3,23:03,Night (20:00-24:00),0
+2304,23,4,23:04,Night (20:00-24:00),0
+2305,23,5,23:05,Night (20:00-24:00),0
+2306,23,6,23:06,Night (20:00-24:00),0
+2307,23,7,23:07,Night (20:00-24:00),0
+2308,23,8,23:08,Night (20:00-24:00),0
+2309,23,9,23:09,Night (20:00-24:00),0
+2310,23,10,23:10,Night (20:00-24:00),0
+2311,23,11,23:11,Night (20:00-24:00),0
+2312,23,12,23:12,Night (20:00-24:00),0
+2313,23,13,23:13,Night (20:00-24:00),0
+2314,23,14,23:14,Night (20:00-24:00),0
+2315,23,15,23:15,Night (20:00-24:00),0
+2316,23,16,23:16,Night (20:00-24:00),0
+2317,23,17,23:17,Night (20:00-24:00),0
+2318,23,18,23:18,Night (20:00-24:00),0
+2319,23,19,23:19,Night (20:00-24:00),0
+2320,23,20,23:20,Night (20:00-24:00),0
+2321,23,21,23:21,Night (20:00-24:00),0
+2322,23,22,23:22,Night (20:00-24:00),0
+2323,23,23,23:23,Night (20:00-24:00),0
+2324,23,24,23:24,Night (20:00-24:00),0
+2325,23,25,23:25,Night (20:00-24:00),0
+2326,23,26,23:26,Night (20:00-24:00),0
+2327,23,27,23:27,Night (20:00-24:00),0
+2328,23,28,23:28,Night (20:00-24:00),0
+2329,23,29,23:29,Night (20:00-24:00),0
+2330,23,30,23:30,Night (20:00-24:00),0
+2331,23,31,23:31,Night (20:00-24:00),0
+2332,23,32,23:32,Night (20:00-24:00),0
+2333,23,33,23:33,Night (20:00-24:00),0
+2334,23,34,23:34,Night (20:00-24:00),0
+2335,23,35,23:35,Night (20:00-24:00),0
+2336,23,36,23:36,Night (20:00-24:00),0
+2337,23,37,23:37,Night (20:00-24:00),0
+2338,23,38,23:38,Night (20:00-24:00),0
+2339,23,39,23:39,Night (20:00-24:00),0
+2340,23,40,23:40,Night (20:00-24:00),0
+2341,23,41,23:41,Night (20:00-24:00),0
+2342,23,42,23:42,Night (20:00-24:00),0
+2343,23,43,23:43,Night (20:00-24:00),0
+2344,23,44,23:44,Night (20:00-24:00),0
+2345,23,45,23:45,Night (20:00-24:00),0
+2346,23,46,23:46,Night (20:00-24:00),0
+2347,23,47,23:47,Night (20:00-24:00),0
+2348,23,48,23:48,Night (20:00-24:00),0
+2349,23,49,23:49,Night (20:00-24:00),0
+2350,23,50,23:50,Night (20:00-24:00),0
+2351,23,51,23:51,Night (20:00-24:00),0
+2352,23,52,23:52,Night (20:00-24:00),0
+2353,23,53,23:53,Night (20:00-24:00),0
+2354,23,54,23:54,Night (20:00-24:00),0
+2355,23,55,23:55,Night (20:00-24:00),0
+2356,23,56,23:56,Night (20:00-24:00),0
+2357,23,57,23:57,Night (20:00-24:00),0
+2358,23,58,23:58,Night (20:00-24:00),0
+2359,23,59,23:59,Night (20:00-24:00),0
